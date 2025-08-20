@@ -1,0 +1,54 @@
+@import "tailwindcss";
+
+:root {
+  font-family: "TAYBreadPan", Arial, sans-serif;
+  /* line-height: 1.5;
+  font-weight: 400; */
+  font-size: 16px;
+
+  color-scheme: light dark;
+  color: rgba(0, 0, 0, 0.87);
+  background-color: #fff4e5;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+@font-face {
+  font-family: "TAYBea";
+  src: url("./assets/fonts/TAYBea.woff") format("woff");
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "TAYBreadPan";
+  src: url("./assets/fonts/TAYBreadPan.woff") format("woff");
+  font-weight: normal;
+  font-style: normal;
+}
+
+h1 {
+  font-size: 2em;
+}
+h2 {
+  font-size: 1.5em;
+}
+h3 {
+  font-size: 1.17em;
+}
+h4 {
+  font-size: 1em;
+}
+h5 {
+  font-size: 0.83em;
+}
+h6 {
+  font-size: 0.67em;
+}
+button {
+  color: #fff4e5;
+  background-color: firebrick;
+}
